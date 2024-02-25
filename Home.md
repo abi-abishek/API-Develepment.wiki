@@ -15,4 +15,4 @@ https://api.selfmade.buzz/api
 
 ## Note
 
-The [Authentoication API](https://git.selfmade.ninja/Abi_Abishek/api-development/-/wikis/Authentication-API) do not have any logout functionality as of now, but can easily create one for yourself.
+The [Authentication API](https://git.selfmade.ninja/Abi_Abishek/api-development/-/wikis/Authentication-API) do not have any logout functionality as of now, but can easily create one for yourself.
