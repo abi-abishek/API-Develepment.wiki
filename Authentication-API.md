@@ -90,7 +90,7 @@ There are 3 type of responses each associated with a status code.
 
 ### Note
 
-To check if an `access_token` is valid, you can use [Get Current User API](https://git.selfmade.ninja/Abi_Abishek/api-development/-/wikis/Get-Current-User-API).
+To check if an `access_token` is valid, you can use [Get Current User API](https://github.com/abi-abishek/API-Develepment/wiki/Get-Current-User-API).
 
 #### Examples
 
